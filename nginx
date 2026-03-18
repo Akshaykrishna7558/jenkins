@@ -2,3 +2,4 @@ FROM nginx:alpine
 EXPOSE 80
 COPY starter /var/www/html
 CMD ["nginx" "-g" "daemon off"]
+
