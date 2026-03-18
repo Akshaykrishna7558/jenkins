@@ -4,4 +4,3 @@ COPY starter /var/www/html
 CMD ["nginx" "-g" "daemon off"]
 
 
-
